@@ -1,21 +1,8 @@
-# Troubleshooting (トラブルシューティング)
+# Troubleshooting
 
-エラーが発生したとき、うまくいかない時はこのページをご覧ください。
+Please see this page when an error occurs or when it does not work.
 
-## 「YouTubeのIDをURLから取得できませんでした。」というエラーが発生する。
+## After pressing "Download Start" and downloading, some video files show "Error".
 
-正規表現で`[/?=]?([-\\w]{11})`にマッチしないURLは受け付けられません。(参考: [Regexper](https://regexper.com/#%5B%2F%3F%3D%5D%3F%28%5B-%5C%5Cw%5D%7B11%7D%29))
-
-## 「指定されたYouTubeURLの動画情報を取得できませんでした。(1)」というエラーが発生する。
-
-このエラーは、URLから取得したIDを使って、YouTubeに動画の情報(タイトルなど)の問い合わせをしたが、うまくいかなかったときに起こるエラーです。  
-大抵、URLが間違っており動画自体が存在しない場合などに発生します。打ち込んだURLをブラウザなどで開いてみて、見られるかどうか確認してみてください。
-
-## 「指定されたYouTubeURLの動画情報を取得できませんでした。(2)」というエラーが発生する。
-
-取得したタイトルが空白の場合に発生します。大抵、動画情報が正常に取得できなかった場合に発生します。
-
-## 「Download Start」を押し、ダウンロードをしたあとに「エラー」と表示される動画ファイルがある
-
-当アプリケーションがラッパーしている`youtube-dl.exe`でエラーが発生したときに発生します。例として、`youtube-dl.exe`にアップデートがあったりなどでまだ対応できてない場合に発生することが多いです。  
-アプリケーション中央の「`YouTubeDLUpdate`」ボタンを押してアップデートを試してみてください。
+Output when an error occurs in `youtube-dl.exe` which is a wrapper of this application. As an example, it often happens when `youtube-dl.exe` has not been supported yet because there is an update.  
+Press the `YouTubeDLUpdate` button in the center of the application and try the update.
