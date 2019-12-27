@@ -11,3 +11,7 @@ After installation, try launching the application again.
 
 Output when an error occurs in `youtube-dl.exe` which is a wrapper of this application. As an example, it often happens when `youtube-dl.exe` has not been supported yet because there is an update.  
 Press the `YouTubeDLUpdate` button in the center of the application and try the update.
+
+### When downloading a long video uploaded to nicovideo.jp, "ERROR: unable to download video data: HTTP Error 403: Forbidden" occurs and the download ends on the way.
+
+This is due to the compatibility between youtube-dl and nicovideo.jp (the relationship between heartbeats). Downloading is possible if you try repeatedly and download to 100%, but we do not recommend it.
