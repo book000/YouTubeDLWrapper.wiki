@@ -4,15 +4,15 @@ Tips: エラーが発生するときは[トラブルシューティング](https
 
 **ここに表示されているスクリーンショットは古いものもあるかもしれませんが、わざわざ古いものをダウンロードしたりせず最新のものをダウンロードしてください。**
 
-## 1. [Releases](https://github.com/book000/YouTubeDLWrapper/releases) から、YouTubeDLWrapper.exeをダウンロード
+## 1. [Releases](https://github.com/book000/YouTubeDLWrapper/releases) から、最新のYouTubeDLWrapper.exeをダウンロード
 
 ![](https://i.imgur.com/6nTy3eT.png)
 
-## 2. デスクトップとかにフォルダ作って、そこにダウンロードしたYouTubeDLWrapper.exeを配置(移動)
+## 2. デスクトップとかにフォルダを作って、そこにダウンロードしたYouTubeDLWrapper.exeを配置(移動)
 
 ![](https://i.imgur.com/u7WYvYg.png)
 
-## 3. [youtube-dl Download Page](https://rg3.github.io/youtube-dl/download.html) から、Windows exeをクリックしてyoutube-dl.exeファイルをダウンロード
+## 3. [youtube-dl Download Page](https://rg3.github.io/youtube-dl/download.html) から、Windows exeをクリックして最新のyoutube-dl.exeファイルをダウンロード
 
 ![](https://i.imgur.com/wz5t9j7.png)
 
