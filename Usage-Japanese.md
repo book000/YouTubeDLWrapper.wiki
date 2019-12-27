@@ -2,6 +2,8 @@
 
 Tips: エラーが発生するときは[トラブルシューティング](https://github.com/book000/YouTubeDLWrapper/wiki/Troubleshooting)を閲覧することをお勧めします。
 
+**ここに表示されているスクリーンショットは古いものもあるかもしれませんが、わざわざ古いものをダウンロードしたりせず最新のものをダウンロードしてください。**
+
 ## 1. [Releases](https://github.com/book000/YouTubeDLWrapper/releases) から、YouTubeDLWrapper.exeをダウンロード
 
 ![](https://i.imgur.com/6nTy3eT.png)
